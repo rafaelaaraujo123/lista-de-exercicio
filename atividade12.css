@@ -1,0 +1,23 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+  }
+  
+  .botao {
+    padding: 15px 30px;
+    font-size: 16px;
+    color: white;
+    background-color: #143b55;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.4s ease; /* animação suave */
+  }
+  
+  .botao:hover {
+    background-color: #611111; /* nova cor ao passar o mouse */
+  }

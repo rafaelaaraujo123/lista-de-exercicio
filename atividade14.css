@@ -1,0 +1,43 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+  }
+  
+  .container {
+    display: flex;
+    height: 100vh;
+  }
+  
+  .coluna {
+    flex: 1; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+  }
+  
+  
+  .coluna1 {
+    background-color: #0f3147;
+  }
+  
+  .coluna2 {
+    background-color: #ece579;
+  }
+  
+  .coluna3 {
+    background-color: #bb1616;
+  }
+  
+ 
+  @media (max-width: 768px) {
+    .container {
+      flex-direction: column;
+    }
+  
+    .coluna {
+      height: 33.33vh;
+    }
+  }

@@ -1,0 +1,21 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f4f4f4;
+}
+
+
+.caixa {
+    width: 150px;
+    height: 150px;
+    background-color: #0b2130;
+    transition: transform 0.4s ease; 
+}
+
+
+.caixa:hover {
+    transform: scale(1.3); 
+}

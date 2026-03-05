@@ -1,0 +1,13 @@
+body {
+    margin: 0;
+    height: 100vh;
+    
+    background: linear-gradient(to right, #81cdff, #cfe2f1);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+    font-family: Arial, sans-serif;
+}
